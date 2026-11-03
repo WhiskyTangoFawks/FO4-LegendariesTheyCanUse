@@ -1,0 +1,22 @@
+{
+  "MutagenObjectType": "ObjectModification",
+  "FormKey": "000425:LegendariesTheyCanUse.esp",
+  "MajorRecordFlagsRaw": 16,
+  "VersionControl": 11547,
+  "EditorID": "TestLegendaryMod",
+  "Fallout4MajorRecordFlags": [
+    "0x10"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "TestLegendaryMod"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "AttachPoint": "1E32C8:Fallout4.esm",
+  "MajorFlags": [
+    "0x10"
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "FormKey": "056F4A:DLCNukaWorld.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 11547,
+  "EditorID": "DLC04_EncRaider05PackLegendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 43,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 30
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3903",
+  "Unknown": 1483,
+  "Factions": [
+    {
+      "Faction": "00F43A:DLCNukaWorld.esm"
+    }
+  ],
+  "DeathItem": "04E350:Fallout4.esm",
+  "Voice": "007CFC:DLCNukaWorld.esm",
+  "DefaultTemplate": "02E805:DLCNukaWorld.esm",
+  "TemplateActors": {
+    "TraitTemplate": "011088:DLCNukaWorld.esm",
+    "StatsTemplate": "02E805:DLCNukaWorld.esm",
+    "FactionsTemplate": "02E805:DLCNukaWorld.esm",
+    "SpellListTemplate": "184754:Fallout4.esm",
+    "AiDataTemplate": "02E805:DLCNukaWorld.esm",
+    "AiPackagesTemplate": "02E805:DLCNukaWorld.esm",
+    "InventoryTemplate": "019567:Fallout4.esm",
+    "ScriptTemplate": "02E805:DLCNukaWorld.esm",
+    "DefPackListTemplate": "02E805:DLCNukaWorld.esm",
+    "AttackDataTemplate": "02E805:DLCNukaWorld.esm"
+  },
+  "Race": "013746:Fallout4.esm",
+  "ActorEffect": [
+    "1FE6BC:Fallout4.esm"
+  ],
+  "Skin": "0ADA90:Fallout4.esm",
+  "AttackRace": "013746:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "1C346F:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm",
+      "Value": 50.0
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 350.0
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm",
+      "Value": 5.0
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 4.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm",
+      "Value": 7.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "023736:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "055C5A:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05859B:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "05F42F:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "19FFBB:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsFriendsAndAllies",
+  "Keywords": [
+    "0A56F5:Fallout4.esm",
+    "024593:Fallout4.esm",
+    "1CF26C:Fallout4.esm"
+  ],
+  "Class": "05F970:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Pack Survivalist"
+  },
+  "CalculatedHealth": 310,
+  "CalculatedActionPoints": 50,
+  "GearedUpWeapons": 1,
+  "HeadParts": [
+    "01EEBB:Fallout4.esm",
+    "01F735:Fallout4.esm",
+    "0423AF:Fallout4.esm",
+    "051631:Fallout4.esm",
+    "0844A7:Fallout4.esm",
+    "11CCBD:Fallout4.esm",
+    "14108F:Fallout4.esm",
+    "144A99:Fallout4.esm",
+    "1ED501:Fallout4.esm",
+    "1ED502:Fallout4.esm"
+  ],
+  "HairColor": "24A057:Fallout4.esm",
+  "CombatStyle": "1EA89B:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.29786128,
+    "Muscular": 0.6242775,
+    "Fat": 0.07786127
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "036674:DLCNukaWorld.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "CrimeFaction": "00F43A:DLCNukaWorld.esm",
+  "TextureLighting": "#BFAEAA",
+  "Morphs": [
+    {
+      "Key": 921646609,
+      "Value": 0.15
+    },
+    {
+      "Key": 921646550,
+      "Value": 0.25868556
+    },
+    {
+      "Key": 921646200,
+      "Value": -0.6192634
+    },
+    {
+      "Key": 921646547,
+      "Value": 0.68584454
+    },
+    {
+      "Key": 921646457,
+      "Value": 0.23
+    },
+    {
+      "Key": 921646630,
+      "Value": 0.57
+    },
+    {
+      "Key": 921646302,
+      "Value": 0.44
+    },
+    {
+      "Key": 921646250,
+      "Value": 0.77
+    },
+    {
+      "Key": 921646549,
+      "Value": -0.5089864
+    },
+    {
+      "Key": 921646548,
+      "Value": -0.54523385
+    }
+  ],
+  "FaceMorphs": [
+    {
+      "Index": 0,
+      "Position": "-0.39825016, 0.04, -0.7505815",
+      "Rotation": "-0.08707581, 0, 0"
+    },
+    {
+      "Index": 1,
+      "Position": "-0.9818811, -0.22, 0.541363"
+    },
+    {
+      "Index": 2,
+      "Position": "0.1991545, -0.3588617, -0.33131826"
+    },
+    {
+      "Index": 3,
+      "Position": "0.2912836, -0.203723, 0.2965655",
+      "Scale": 0.41305587
+    },
+    {
+      "Index": 4,
+      "Position": "0, 0, -0.36212525",
+      "Scale": 0.48364413
+    },
+    {
+      "Index": 5,
+      "Position": "0.42637962, 0.01, 0.4017277",
+      "Rotation": "0, -0.66, 0",
+      "Scale": -0.35
+    },
+    {
+      "Index": 6,
+      "Position": "-0.30693105, 0.039055176, 0.7343183"
+    },
+    {
+      "Index": 7,
+      "Position": "-0.71226704, 0.8819325, -0.2783066"
+    },
+    {
+      "Index": 8,
+      "Position": "-0.7872534, -0.87, -0.0055076447",
+      "Scale": 0.99722236
+    },
+    {
+      "Index": 9,
+      "Position": "-0.48, 0.23, -0.12",
+      "Scale": 0.60736656
+    },
+    {
+      "Index": 10,
+      "Position": "0.9163066, 0.57457876, 0.029454336",
+      "Scale": -0.4560717
+    },
+    {
+      "Index": 25,
+      "Position": "0, -0.35452, 0.8275104",
+      "Scale": -0.6185862
+    },
+    {
+      "Index": 26,
+      "Position": "-0.63015205, 0.73881865, 0.2936265"
+    },
+    {
+      "Index": 27,
+      "Position": "0.85526454, -0.29268315, 0.33306056"
+    },
+    {
+      "Index": 62,
+      "Position": "0.2272711, -0.8264977, -0.23344292"
+    },
+    {
+      "Index": 63,
+      "Position": "0, -0.92273664, -0.16959365"
+    },
+    {
+      "Index": 921646266,
+      "Position": "-0.42974064, 0.22090715, -0.38676906",
+      "Scale": 0.93932813
+    },
+    {
+      "Index": 921646267,
+      "Position": "-0.6730812, -0.42170805, -0.10535617"
+    },
+    {
+      "Index": 921646268,
+      "Position": "0, 0.82884157, -0.066658184"
+    },
+    {
+      "Index": 921646269,
+      "Position": "-0.23356842, 0.37224558, -0.79",
+      "Rotation": "0.19859599, 0, 0",
+      "Scale": 0.15958206
+    },
+    {
+      "Index": 921646270,
+      "Position": "0, 0, -0.596671"
+    },
+    {
+      "Index": 921646271,
+      "Position": "0.8243009, 0.1775508, 0.2921499",
+      "Rotation": "0.3918728, 0, -0.55027896",
+      "Scale": -0.5341951
+    },
+    {
+      "Index": 921646272,
+      "Position": "0, -0.17112592, -0.77324784"
+    },
+    {
+      "Index": 921646273,
+      "Position": "-0.27, -0.6698938, 0.1",
+      "Rotation": "-0.7829591, 0, 0",
+      "Scale": 0.49760708
+    },
+    {
+      "Index": 921646274,
+      "Position": "0, -0.27150422, -0.20349713",
+      "Scale": -0.052084375
+    },
+    {
+      "Index": 921646275,
+      "Position": "0.26, -0.15, 0.33",
+      "Rotation": "0.6642954, 0, 0",
+      "Scale": -0.6690888
+    },
+    {
+      "Index": 921646276,
+      "Position": "-0.10851955, -0.7835776, 0.08",
+      "Scale": 0.46611288
+    },
+    {
+      "Index": 921646277,
+      "Position": "-0.79508334, 0.63321304, -0.07310301",
+      "Rotation": "0, 0, -0.6249834"
+    },
+    {
+      "Index": 921646278,
+      "Position": "0, 0.7254141, -0.97906744",
+      "Scale": 0.5109807
+    },
+    {
+      "Index": 921646279,
+      "Position": "0, -0.23881768, -0.7882047",
+      "Scale": -0.30041757
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

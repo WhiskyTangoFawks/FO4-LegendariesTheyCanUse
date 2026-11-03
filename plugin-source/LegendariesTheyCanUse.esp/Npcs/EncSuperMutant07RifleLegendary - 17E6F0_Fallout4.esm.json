@@ -1,0 +1,164 @@
+{
+  "FormKey": "17E6F0:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 11547,
+  "EditorID": "EncSuperMutant07RifleLegendary",
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "Respawn"
+  ],
+  "XpValueOffset": 63,
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 48
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "3895",
+  "Factions": [
+    {
+      "Faction": "058305:Fallout4.esm"
+    }
+  ],
+  "DeathItem": "249196:Fallout4.esm",
+  "Voice": "0C7203:Fallout4.esm",
+  "DefaultTemplate": "14238B:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "1F4189:Fallout4.esm",
+    "StatsTemplate": "14238B:Fallout4.esm",
+    "FactionsTemplate": "14238B:Fallout4.esm",
+    "AiDataTemplate": "14238B:Fallout4.esm",
+    "AiPackagesTemplate": "14238B:Fallout4.esm",
+    "InventoryTemplate": "24754C:Fallout4.esm",
+    "ScriptTemplate": "14238B:Fallout4.esm",
+    "DefPackListTemplate": "14238B:Fallout4.esm",
+    "AttackDataTemplate": "14238B:Fallout4.esm"
+  },
+  "Race": "01A009:Fallout4.esm",
+  "ActorEffect": [
+    "1FE6BC:Fallout4.esm"
+  ],
+  "Skin": "01A00B:Fallout4.esm",
+  "AttackRace": "01A009:Fallout4.esm",
+  "CombatOverridePackageList": "04223F:Fallout4.esm",
+  "Perks": [
+    {
+      "Perk": "0A2775:Fallout4.esm",
+      "Rank": 1
+    },
+    {
+      "Perk": "1C346F:Fallout4.esm",
+      "Rank": 1
+    }
+  ],
+  "Properties": [
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm",
+      "Value": 750.0
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm",
+      "Value": 7.0
+    },
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002E3:Fallout4.esm",
+      "Value": 105.0
+    },
+    {
+      "ActorValue": "0002EB:Fallout4.esm",
+      "Value": 60.0
+    },
+    {
+      "ActorValue": "0002E4:Fallout4.esm",
+      "Value": 35.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "0585A6:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0EDCDF:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "0F2E1E:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "1081B9:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Item": {
+        "Item": "24754E:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Aggression": "VeryAggressive",
+  "Confidence": "Foolhardy",
+  "EnergyLevel": 50,
+  "Assistance": "HelpsAllies",
+  "Keywords": [
+    "1CF26C:Fallout4.esm"
+  ],
+  "Class": "076A07:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Legendary Super Mutant Overlord"
+  },
+  "GearedUpWeapons": 1,
+  "CombatStyle": "0A881F:Fallout4.esm",
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.5,
+    "Muscular": 0.5
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "0A73A1:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#808080",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

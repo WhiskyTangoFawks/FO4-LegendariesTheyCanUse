@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Legendaries\ They\ Can\ Use.manifest.json
+/MCM/Config/LegendariesTheyCanUse/config.json
+/Scripts/LegendaryItemQuestScript.pex
+/Scripts/Source/User/LegendaryItemQuestScript.psc
