@@ -1,0 +1,23 @@
+{
+  "modName": "LegendariesTheyCanUse",
+  "displayName": "Legendaries They Can Use",
+  "minMcmVersion": 1,
+  "pluginRequirements": [
+    "LegendariesTheyCanUse.esp"
+  ],
+  "content": [
+    {
+      "text": "<p align='center'><font size='30'>Barter</font></p>",
+      "html": true,
+      "type": "text"
+    },
+    {
+      "text": "Enable fallback legendary placement if NPC doesn't have any weapons or armor",
+      "type": "switcher",
+      "valueOptions": {
+        "sourceType": "GlobalValue",
+        "sourceForm": "LegendariesTheyCanUse.esp|0426"
+      }
+    }
+  ]
+}
