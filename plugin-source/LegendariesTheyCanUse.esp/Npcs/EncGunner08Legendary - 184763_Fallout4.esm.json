@@ -190,39 +190,48 @@
   "FaceMorphs": [
     {
       "Index": 100001,
-      "Position": "0, -1, 0"
+      "Position": "0, -1, 0",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 100002,
-      "Position": "0, 1, 0"
+      "Position": "0, 1, 0",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 100003,
-      "Position": "0, -0.18, -0.58"
+      "Position": "0, -0.18, -0.58",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 100004,
-      "Position": "0, 0, 0.31"
+      "Position": "0, 0, 0.31",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 100011,
-      "Position": "0, 0, -0.18"
+      "Position": "0, 0, -0.18",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 100012,
-      "Position": "0, 0, 0.44"
+      "Position": "0, 0, 0.44",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 100014,
-      "Scale": -0.3
+      "Scale": -0.3,
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 100022,
-      "Position": "0, 0.77, 0"
+      "Position": "0, 0.77, 0",
+      "Unknown": "0x0000000000000000"
     },
     {
       "Index": 100023,
-      "Position": "0, -0.97, 0"
+      "Position": "0, -0.97, 0",
+      "Unknown": "0x0000000000000000"
     }
   ],
   "FacialMorphIntensity": 2.0,
