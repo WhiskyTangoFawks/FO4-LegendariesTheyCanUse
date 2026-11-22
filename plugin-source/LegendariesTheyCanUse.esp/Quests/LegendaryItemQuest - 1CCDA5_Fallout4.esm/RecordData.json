@@ -8,19 +8,319 @@
         "Name": "LegendaryItemQuestScript",
         "Properties": [
           {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "AmmoData",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "01F276:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "067381:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "18ABDF:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "18ABE0:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "01F66B:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "067382:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "04CE87:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "067384:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "09221C:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "0DB29E:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "01F66A:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "067383:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "01F279:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "067387:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "01F278:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "067385:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "01F66C:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "067386:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "1025AA:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "1C50A1:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "0FD11C:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "18ABE4:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "18ABE2:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "18ABE6:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "0E6B2E:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "1C6C0F:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "0CAC78:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "14F6E1:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "1025AE:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "18ABE7:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "0C1897:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "0C1898:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "075FE4:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "18ABE1:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "0DF279:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "18ABE8:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "0E942C:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "03678C:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptIntProperty",
+                    "Name": "count",
+                    "Data": 7
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "0CABA3:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "178EC6:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ammoType",
+                    "Object": "18506B:Fallout4.esm"
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "AmmoLeveledList",
+                    "Object": "1BBC20:Fallout4.esm"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "IncreasedCost",
+            "Object": "21A6B5:Fallout4.esm"
+          },
+          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "LGND_PossibleLegendaryItemBaseLists",
             "Object": "1CCDA8:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "SpawnedLegendaryItem",
-            "Object": "1CD0AA:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "TestLegendaryMod",
-            "Object": "000425:LegendariesTheyCanUse.esp"
           },
           {
             "MutagenObjectType": "ScriptStructListProperty",
@@ -933,313 +1233,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "IncreasedCost",
-            "Object": "21A6B5:Fallout4.esm"
+            "Name": "SpawnedLegendaryItem",
+            "Object": "1CD0AA:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptStructListProperty",
-            "Name": "AmmoData",
-            "Structs": [
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "01F276:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "067381:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "18ABDF:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "18ABE0:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "01F66B:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "067382:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "04CE87:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "067384:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "09221C:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "0DB29E:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "01F66A:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "067383:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "01F279:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "067387:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "01F278:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "067385:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "01F66C:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "067386:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "1025AA:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "1C50A1:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "0FD11C:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "18ABE4:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "18ABE2:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "18ABE6:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "0E6B2E:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "1C6C0F:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "0CAC78:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "14F6E1:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "1025AE:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "18ABE7:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "0C1897:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "0C1898:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "075FE4:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "18ABE1:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "0DF279:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "18ABE8:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "0E942C:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "03678C:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptIntProperty",
-                    "Name": "count",
-                    "Data": 7
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "0CABA3:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "178EC6:Fallout4.esm"
-                  }
-                ]
-              },
-              {
-                "Members": [
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "ammoType",
-                    "Object": "18506B:Fallout4.esm"
-                  },
-                  {
-                    "MutagenObjectType": "ScriptObjectProperty",
-                    "Name": "AmmoLeveledList",
-                    "Object": "1BBC20:Fallout4.esm"
-                  }
-                ]
-              }
-            ]
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "TestLegendaryMod",
+            "Object": "000425:LegendariesTheyCanUse.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -1256,7 +1256,10 @@
     ],
     "Versioning": [
       "Break0"
-    ]
+    ],
+    "Script": {
+      "Name": ""
+    }
   },
   "Data": {
     "Flags": [
