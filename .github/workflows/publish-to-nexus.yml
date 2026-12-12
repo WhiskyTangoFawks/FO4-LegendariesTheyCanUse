@@ -10,11 +10,19 @@ env:
   NEXUS_MOD: "61411"
   NEXUS_FILE: "333558"
 
+defaults:
+  run:
+    shell: bash
+
 jobs:
   publish:
     runs-on: ubuntu-slim
     timeout-minutes: 15
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: .github
+
       - name: Download the release's zip
         env:
           GH_TOKEN: ${{ github.token }}
@@ -24,25 +32,74 @@ jobs:
           echo "zip=$(ls *.zip)" >> "$GITHUB_ENV"
           echo "version=${TAG#v}" >> "$GITHUB_ENV"
 
-      # The upload takes Nexus's own IDs for the mod and the file, not the ones its pages show.
-      - name: Resolve the Nexus IDs
+      # The upload takes Nexus's own IDs, not the ones its pages show. The new version keeps the name, description and
+      # default-download flag of the file's latest version: the user edits those on Nexus.
+      - name: Read the file's latest version
         env:
           KEY: ${{ secrets.NEXUSMODS_API_KEY }}
         run: |
           api() { curl -fsS -H "apikey: $KEY" "https://api.nexusmods.com/v3$1"; }
-          file=$(api "/games/fallout4/mod-file-versions/$NEXUS_FILE")
-          echo "mod_id=$(api "/games/fallout4/mods/$NEXUS_MOD" | jq -r .data.id)" >> "$GITHUB_ENV"
-          echo "file_id=$(jq -r .data.file.id <<<"$file")" >> "$GITHUB_ENV"
-          echo "name=$(jq -r .data.file.name <<<"$file")" >> "$GITHUB_ENV"
+          file_id=$(api "/games/fallout4/mod-file-versions/$NEXUS_FILE" | jq -er .data.file.id)
+          latest=$(api "/mod-files/$file_id/versions" | jq -ec '.data.versions | max_by(.position | tonumber)')
+          mod_id=$(api "/games/fallout4/mods/$NEXUS_MOD" | jq -er .data.id)
+          # The v3 API has no description; GraphQL returns it HTML-escaped.
+          graphql=$(curl -fsS https://api.nexusmods.com/v2/graphql -H 'content-type: application/json' \
+            -d "{\"query\":\"{ modFiles(modId: $NEXUS_MOD, gameId: 1151) { fileId description } }\"}")
+          description=$(jq -er --argjson id "$(jq -r .game_scoped_id <<<"$latest")" '.data.modFiles[] | select(.fileId == $id) | .description // ""
+            | gsub("<br />"; "") | gsub("&#(?<n>[0-9]+);"; [.n | tonumber] | implode)
+            | gsub("&lt;"; "<") | gsub("&gt;"; ">") | gsub("&quot;"; "\"") | gsub("&amp;"; "&")' <<<"$graphql")
+          name=$(jq -er .name <<<"$latest")
+          {
+            echo "mod_id=$mod_id"
+            echo "file_id=$file_id"
+            echo "name=$name"
+            echo "primary=$(jq -r '.is_primary // false' <<<"$latest")"
+            echo "description<<NEXUS_EOF"
+            printf '%s\n' "$description"
+            echo NEXUS_EOF
+          } >> "$GITHUB_ENV"
 
-      - uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2 # v1.0.0-beta.11
+      # nexus-requirements.json names each requirement's files by the IDs the Nexus page shows; any one of them meets it.
+      - name: Read the requirements
+        env:
+          KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+        run: |
+          req=.github/nexus-requirements.json
+          [ -f "$req" ] || exit 0
+          api() { curl -fsS -H "apikey: $KEY" "https://api.nexusmods.com/v3$1"; }
+          ids='{}'
+          for id in $(jq -r '.files[]?[]' "$req" | sort -u); do
+            version_id=$(api "/games/fallout4/mod-file-versions/$id" | jq -er .data.id)
+            ids=$(jq -c --arg k "$id" --arg v "$version_id" '.[$k] = $v' <<<"$ids")
+          done
+          dlcs=$(api /games/fallout4/dlcs)
+          ranges=$(jq -ec --argjson ids "$ids" '{dependency_definitions: [.files[]? | {ranges: [.[] | {min_version_id: $ids[tostring]}]}]}' "$req")
+          dlc=$(jq -ec --argjson d "$dlcs" '{dlc_dependency_definitions: [.dlc[]? as $n | {dlc_ids: ([$d.data.dlcs[] | select(.name == $n) | .id] | if . == [] then error("No DLC named \($n)") else . end)}]}' "$req")
+          printf 'ranges=%s\ndlc=%s\n' "$ranges" "$dlc" >> "$GITHUB_ENV"
+
+      - id: upload
+        uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2 # v1.0.0-beta.11
         with:
           api_key: ${{ secrets.NEXUSMODS_API_KEY }}
           mod_id: ${{ env.mod_id }}
           file_id: ${{ env.file_id }}
           filename: ${{ env.zip }}
           display_name: ${{ env.name }}
+          description: ${{ env.description }}
+          primary_mod_manager_download: ${{ env.primary }}
           version: ${{ env.version }}
           changelog: ${{ github.event.release.body }}
           archive_existing_version: true
           update_mod_version: true
+
+      # A mod shows file requirements only once it stops using the legacy mod-level ones.
+      - name: Set the requirements
+        if: env.ranges != ''
+        env:
+          KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+          VERSION_ID: ${{ steps.upload.outputs.version_id }}
+        run: |
+          put() { curl -fsS -X PUT -H "apikey: $KEY" -H 'content-type: application/json' -d "$2" "https://api.nexusmods.com/v3$1" >/dev/null; }
+          put "/mods/$mod_id/toggle-legacy-mod-requirements" '{"enabled":false}'
+          put "/mod-file-versions/$VERSION_ID/dependencies/ranges" "$ranges"
+          put "/mod-file-versions/$VERSION_ID/dependencies/dlc" "$dlc"
