@@ -9,3 +9,5 @@
 !/MCM/**
 !/Scripts/
 !/Scripts/**
+!/.github/
+!/.github/**

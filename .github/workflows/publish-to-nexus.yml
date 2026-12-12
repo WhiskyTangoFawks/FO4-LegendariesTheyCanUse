@@ -1,0 +1,47 @@
+# Uploads a release's zip to Nexus as the next version of this mod's file. LitR's tools/publish-mod makes the release.
+name: Publish to Nexus
+
+on:
+  release:
+    types: [published]
+
+env:
+  # As the Nexus page shows them: the mod's ID, and any version of the file this mod publishes.
+  NEXUS_MOD: "61411"
+  NEXUS_FILE: "333558"
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download the release's zip
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p '*.zip'
+          echo "zip=$(ls *.zip)" >> "$GITHUB_ENV"
+          echo "version=${TAG#v}" >> "$GITHUB_ENV"
+
+      # The upload takes Nexus's own IDs for the mod and the file, not the ones its pages show.
+      - name: Resolve the Nexus IDs
+        env:
+          KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+        run: |
+          api() { curl -fsS -H "apikey: $KEY" "https://api.nexusmods.com/v3$1"; }
+          file=$(api "/games/fallout4/mod-file-versions/$NEXUS_FILE")
+          echo "mod_id=$(api "/games/fallout4/mods/$NEXUS_MOD" | jq -r .data.id)" >> "$GITHUB_ENV"
+          echo "file_id=$(jq -r .data.file.id <<<"$file")" >> "$GITHUB_ENV"
+          echo "name=$(jq -r .data.file.name <<<"$file")" >> "$GITHUB_ENV"
+
+      - uses: Nexus-Mods/upload-action@98532f7670c27cbecc78fae03fa3e278147827e2 # v1.0.0-beta.11
+        with:
+          api_key: ${{ secrets.NEXUSMODS_API_KEY }}
+          mod_id: ${{ env.mod_id }}
+          file_id: ${{ env.file_id }}
+          filename: ${{ env.zip }}
+          display_name: ${{ env.name }}
+          version: ${{ env.version }}
+          changelog: ${{ github.event.release.body }}
+          archive_existing_version: true
+          update_mod_version: true
